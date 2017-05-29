@@ -1,0 +1,47 @@
+https://www.planttext.com/?text=VLBBJiCm4BpxA_O8IFq17r0B21G915Be2N5Oacs8cZZ83o5KvTznx2HTqffSaioCPyUZNHkBshgs4MzNxx1QNSFc6_S44kvhRIoOWXH1qs4fX9TQWcsM5vf8FQ72YZGS19nW4dPOKgPUwvQIzBEpIVu3YtsbEwVAo7XHd1xJ3JFx6RlnuWLqHpjqZTteoenCF-MFXeR7dqv5wZWYFXoLlf0nJveSfWP1pxnVdFcCujcQGH8KXYfES3nhrdtzvtNspAtJcfJDfuYkzN-6tJCXa90jeD5wRdIhQlkJXqKv7D7bgJzDFr0YIB2DTGxBoEeLx8e3nQPAUFGB6hulBWKZ-3w7jwV5cbJf5_uN
+
+@startuml
+[*] --> Awake : First scene load
+
+state UIScreenManager {
+  UIScreenManager : fadeInTime
+  UIScreenManager : fadeOutTime
+  UIScreenManager : backgroundScreen
+  state Awake {
+  }
+  state Back {
+  }
+  state DefaultArgs {
+  }
+}
+
+state ScreensManager {
+    state ScreenAwake {
+        ScreenAwake : screen
+        ScreenAwake : screenArgs
+    }
+    state PushScreen {
+      PushScreen : name
+      PushScreen : args
+    }
+    state PopScreen {
+      PushScreen : args
+    }
+    state CurrentScreenArguments {
+        CurrentScreenArguments : IScreenArguments
+    }
+}
+
+state UnityScene {
+}
+
+state IScreenArguments {
+    state GetScreenArguments {
+    }
+}
+
+Awake --> ScreenAwake
+PushScreen --> UnityScene : LoadScene()
+UnityScene --> Awake : Awake()
+
+@enduml
