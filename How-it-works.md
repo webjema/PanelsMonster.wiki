@@ -37,27 +37,27 @@ For more complex panels custom component may be required.
 ### ScreensManager
 It's a singleton for the entire app. This class manages screens stack (with screens' arguments) and global objects instantiation.
 
-**PushScreen**
+**PushScreen** - 
 Puts screen to stack (and its' arguments) and loads a scene.
 
-**PopScreen**
+**PopScreen** - 
 Gets screen from a stack (and its' arguments) and loads a scene. There is an option to reset already saved arguments or provide new arguments.
 
-**CurrentScreenArguments**
+**CurrentScreenArguments** - 
 Returns arguments of a current active scene.
 
 ### PanelsManager
 It's a singleton for a scene or entire app. If this component is not attached to any scene then must be inited on application start.
 
-**GetPanel**
+**GetPanel** - 
 The main method of PanelsManager. There are several options to get panel object - by string name, by enum name, and by class name. On GetPanel call PanelsManager tries to find a panel in already inited panels list first. If it's new panel - PanelsManager asks PanelsHolders to find panel by name.
 
-**Show**
+**Show** - 
 Enables provided panel. During this call, InitPanel method of Panel component and OnPanelShow method of PanelsHolder are called.
 
 _TODO: animations options here_
 
-**Close**
+**Close** - 
 Disables provided panel. During this call OnPanelClose method of PanelsHolder are called.
 
 ### PanelsHolder
