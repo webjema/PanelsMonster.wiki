@@ -1,0 +1,73 @@
+https://www.planttext.com/plantuml/img/VPJ1Ri8m38RlUOgS9_42FKmCD1ZIjgBrEEqG4WywGeAIL1EQ-kvptD8sLU7O_tFDxxysSn-42zL9iy-7BpwRFVBS518Cl5gXGF4CdxcF0jUeC8Rr0VXM6D3-JHYn1yV_61yf6J_JyulL2foVu0g-HQK3oOYRjcje1EfOTt9niByZQQcjXv6MEa_P1tW8GxyrgzDX6gl4U2fTXxbDrk84-Uu7PBXJj7KuykvEmSQWIriv2Nv5X4eRZnjJXjPRFP1NfL7KQt5vHmyJ5RaXtaKuIViqKxmGyhXtjZ9ggKjvx2hIw8QPuJ3MHBE9f4elTXhm0yLjIn2OIFeVIg2Cld8pif6KK7HRPy_WGWb-5DdGNpetEPaawQWzYH7UwaS1te85RdLZy39DdsGehHccoz9TZdSvt62Mh7Eaj1yPVnRom0_Dyf3KNZGDss9A3BzISzQCTKSNQySBbV6LTTpOm4jiXrRQKs25FS6Y2W7xnFUwS5WVqrKdgNNIBIDZSp0A_tZ-0G00
+
+https://www.planttext.com/?text=VPJ1Ri8m38RlUOgS9_42FKmCD1ZIjgBrEEqG4WywGeAIL1EQ-kvptD8sLU7O_tFDxxysSn-42zL9iy-7BpwRFVBS518Cl5gXGF4CdxcF0jUeC8Rr0VXM6D3-JHYn1yV_61yf6J_JyulL2foVu0g-HQK3oOYRjcje1EfOTt9niByZQQcjXv6MEa_P1tW8GxyrgzDX6gl4U2fTXxbDrk84-Uu7PBXJj7KuykvEmSQWIriv2Nv5X4eRZnjJXjPRFP1NfL7KQt5vHmyJ5RaXtaKuIViqKxmGyhXtjZ9ggKjvx2hIw8QPuJ3MHBE9f4elTXhm0yLjIn2OIFeVIg2Cld8pif6KK7HRPy_WGWb-5DdGNpetEPaawQWzYH7UwaS1te85RdLZy39DdsGehHccoz9TZdSvt62Mh7Eaj1yPVnRom0_Dyf3KNZGDss9A3BzISzQCTKSNQySBbV6LTTpOm4jiXrRQKs25FS6Y2W7xnFUwS5WVqrKdgNNIBIDZSp0A_tZ-0G00
+
+@startuml
+[*] --> OnSceneLoaded : On scene load
+
+state PanelsManager {
+  PanelsManager : panelsHolders
+  PanelsManager : defaultPanel
+  state GetPanel {
+  }
+  state Show {
+  }
+  state Close {
+  }
+  state OnSceneLoaded {
+  }
+  state ResetManager {
+  }
+}
+
+state PanelsHolder {
+    PanelsHolder : panels
+    PanelsHolder : panelsGameObjects
+    PanelsHolder : panelsPrefabs
+    PanelsHolder : panelsInResourcesFolder
+    state Init {
+    }
+    state FindPanelByName {
+    }
+    state OnPanelShow {
+    }
+    state OnPanelClose {
+    }
+    state BackgroundClick {
+    }
+}
+
+state Panel {
+    Panel : onInit
+    Panel : disableOnStart
+    Panel : enableBackground
+    Panel : closeOnBackgroundClick
+    Panel : panelProperties
+    state InitPanel {
+    }
+    state OnStart {
+    }
+    state OnClick {
+    }
+    state ShowPanel {
+    }
+    state ClosePanel {
+    }
+    state SetProperty {
+    }
+    state SetAction {
+    }
+}
+
+
+OnSceneLoaded --> ResetManager
+ResetManager --> Init : Each holder
+Init --> OnStart : Each panel on scene
+
+GetPanel --> FindPanelByName : For not inited panels
+
+SomeButton --> ShowPanel
+ShowPanel --> Show
+Show --> OnPanelShow
+
+@enduml
