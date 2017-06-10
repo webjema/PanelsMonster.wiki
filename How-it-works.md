@@ -1,4 +1,3 @@
-# How it works
 ## Screens managing
 On application start **the first scene** with **UIScreenManager** component calls **ScreenAwake** method of main **ScreensManager** (singleton).
 
