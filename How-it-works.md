@@ -5,7 +5,7 @@ During this call initialization of **ScreensManager** occurs (global objects ins
 
 There are two main methods in **ScreensManager** - **PushScreen** and **PopScreen**
 
-_TODO: add **SetScreen** method (replaces current screen with new one in screens stack)_
+**SetScreen** method - replaces current screen with new one in screens stack.
 
 **PushScreen** - loads new screen (scene) and adds it to screens stack.
 
