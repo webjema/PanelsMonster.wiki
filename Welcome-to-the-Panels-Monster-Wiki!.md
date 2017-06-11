@@ -1,5 +1,3 @@
-# Welcome to the Panels Monster Wiki!
-
 ## How it works
 To learn how it works, check "Panels Monster Demo 1" and "Panels Monster Demo 2" projects.
 Read [How it works](https://github.com/webjema/PanelsMonster/wiki/How-it-works) to find out about Panels Monster classes and methods.
