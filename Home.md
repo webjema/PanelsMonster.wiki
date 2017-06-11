@@ -9,5 +9,5 @@ Basic [Screens managing diagram](https://www.planttext.com/plantuml/img/TLBBJiCm
 Basic [Panels managing diagram](https://www.planttext.com/plantuml/img/VPJ1Ri8m38RlUOgS9_42FKmCD1ZIjgBrEEqG4WywGeAIL1EQ-kvptD8sLU7O_tFDxxysSn-42zL9iy-7BpwRFVBS518Cl5gXGF4CdxcF0jUeC8Rr0VXM6D3-JHYn1yV_61yf6J_JyulL2foVu0g-HQK3oOYRjcje1EfOTt9niByZQQcjXv6MEa_P1tW8GxyrgzDX6gl4U2fTXxbDrk84-Uu7PBXJj7KuykvEmSQWIriv2Nv5X4eRZnjJXjPRFP1NfL7KQt5vHmyJ5RaXtaKuIViqKxmGyhXtjZ9ggKjvx2hIw8QPuJ3MHBE9f4elTXhm0yLjIn2OIFeVIg2Cld8pif6KK7HRPy_WGWb-5DdGNpetEPaawQWzYH7UwaS1te85RdLZy39DdsGehHccoz9TZdSvt62Mh7Eaj1yPVnRom0_Dyf3KNZGDss9A3BzISzQCTKSNQySBbV6LTTpOm4jiXrRQKs25FS6Y2W7xnFUwS5WVqrKdgNNIBIDZSp0A_tZ-0G00)
 
 ## How to install
-Read [How to install](https://github.com/webjema/PanelsMonster/wiki/How-it-works) wiki page to find out about Panels Monster installation.
+Read [How to install](https://github.com/webjema/PanelsMonster/wiki/How-to-install) wiki page to find out about Panels Monster installation.
 There is also ["How to install" video](https://www.youtube.com)
