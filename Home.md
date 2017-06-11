@@ -1,7 +1,7 @@
 # Welcome to the Panels Monster Wiki!
 
 ## How it works
-To learn how it works check "Panels Monster Demo 1" and "Panels Monster Demo 2" projects.
+To learn how it works, check "Panels Monster Demo 1" and "Panels Monster Demo 2" projects.
 Read [How it works](https://github.com/webjema/PanelsMonster/wiki/How-it-works) to find out about Panels Monster classes and methods.
 
 Basic [Screens managing diagram](https://www.planttext.com/plantuml/img/TLBBJiCm4BpxA_P8aVe3Fg0M42WIg4YX9yHXIROXQk8WFuHGbN_7iPDqIN4kYMV6ivFHRen5RLtRYBVhTrYlRs3xZKS22G-rDXPCGOgWwR0KmaijmJxB2qsadb5XHHfE0Yum2GSiALElTKj9UkTial_0ubZfpgaoCbuKfyTqmyn-ncwzU07Tqm5TOxUwCYFJJ_cZeU7nfrkHEe-83qUbBsJCaoQ7gK7GC-yNPpwZUBPca0I5eOeB7FyrwxwMNZEIk7Bdj2PbyocXQ_t9iDzC22Ha2sYqdWlTgzh-v65FJcTqUUjFqO-K219iOvl3Bh9s1MjbeDXK2Kz-FyFtrKemWgzpU7jQR4YLVjz_0G00)
